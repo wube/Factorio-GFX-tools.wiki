@@ -4,8 +4,8 @@ Welcome to the Factorio-GFX-tools wiki!
 
 1. [Blender](https://github.com/wube/Factorio-GFX-tools/wiki/Blender)
 
-2. Photoshop
+2. [Photoshop](https://github.com/wube/Factorio-GFX-tools/wiki/02.-Photoshop)
 
-3. After Effects
+3. [After Effects](https://github.com/wube/Factorio-GFX-tools/wiki/03.-After-Effects)
 
-4. Spritesheeter
+4. [Spritesheeter](https://github.com/wube/Factorio-GFX-tools/wiki/04.-Spritesheeter)
