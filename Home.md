@@ -1,8 +1,8 @@
 Welcome to the Factorio-GFX-tools wiki!
 
-0. [General standards](https://github.com/wube/Factorio-GFX-tools/wiki/General-standards)
+0. [General standards](https://github.com/wube/Factorio-GFX-tools/wiki/00.-General-standards)
 
-1. [Blender](https://github.com/wube/Factorio-GFX-tools/wiki/Blender)
+1. [Blender](https://github.com/wube/Factorio-GFX-tools/wiki/01.-Blender)
 
 2. [Photoshop](https://github.com/wube/Factorio-GFX-tools/wiki/02.-Photoshop)
 
