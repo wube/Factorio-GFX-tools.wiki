@@ -1,0 +1,1 @@
+https://github.com/wube/Factorio-GFX-tools/tree/main/blender-rendering-scripts
