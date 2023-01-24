@@ -1,0 +1,1 @@
+This page is trying to mention the most common thing we do when installing software.
