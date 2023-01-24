@@ -7,6 +7,7 @@ We often use scripts to run Blender and After effects renders. In order to have 
 ![image](https://user-images.githubusercontent.com/18735151/214256496-edaf26fd-8002-4b4f-a893-63e8e16d54aa.png)
 
 Note: I have needed to restart the computer to make these work.
+Note2: You will want to keep these up to date, like when you update Blender or After effects. Unless you uninstall the old versions it would probably keep working, but you know how it is...
 
 After having this set up, if you launch command line, you should be able to:
 - type "blender" to open blender
